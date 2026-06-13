@@ -1,0 +1,23 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+body{
+    padding: 20px;
+    background-color:#ffff;
+    color:#404040 (red=64, green=64, blue=64);
+    font-feature-settings:  11px;
+    font-family: Georgia
+}
+form{color:#de1111; 
+    margin-bottom:40px;
+    font-family:Helvetica, Arial, sans-serif40px;
+    font-size: 40px
+}
+h1, h2, h3, h4{color:#a4a400; 
+    margin-bottom:40px;
+    font-family:Helvetica, Arial, sans-serif40px;
+    
+}
